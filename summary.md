@@ -10,3 +10,7 @@ This dataset has 4 students and the highest mark is 91.
 | Zara | Maths | 84 |
 
 The average mark is 79.75.
+Project Summary
+
+Total students: 4
+Highest mark: 91
