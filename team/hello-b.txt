@@ -1,0 +1,3 @@
+Hello from [Classmate Name]! I am learning Git.
+
+Replace the placeholder with your partner's name and complete the real collaborator activity with your classmate as required in Part 5.
