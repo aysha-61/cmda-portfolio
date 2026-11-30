@@ -12,3 +12,4 @@ This repository was created for CS181L – Application of ICT, Lab Manual 2: Git
 - `summary.md` — short summary of the dataset
 - `index.html` — simple portfolio homepage
 - `team/hello-b.txt` — sample team contribution (replace with your classmate's contribution)
+Hobbies: Reading, learning technology and exploring ICT.
